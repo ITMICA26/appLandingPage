@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YourApp | Intelligence in your pocket</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body class="text-white antialiased">
+
+<nav class="fixed top-0 w-full z-[110] glass transition-all duration-300" id="main-nav">
+    <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+        <a href="index.html" class="text-2xl font-extrabold tracking-tighter">YOUR<span class="text-gray-500">APP</span></a>
+        
+        <div class="hidden lg:flex space-x-10 text-sm font-medium text-gray-400">
+            <a href="index.html" class="hover:text-white transition">Home</a>
+            <a href="shop.html" class="hover:text-white transition">Shop</a>
+            <a href="blog.html" class="hover:text-white transition">Blog</a>
+        </div>
+
+        <div class="hidden md:flex items-center gap-3">
+            <a href="https://apps.apple.com" target="_blank" class="w-32 transition hover:opacity-80">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Download_on_the_App_Store_Badge.svg" alt="App Store">
+            </a>
+            <a href="https://play.google.com" target="_blank" class="w-32 transition hover:opacity-80">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Play Store">
+            </a>
+        </div>
+
+        <button id="menu-btn" class="md:hidden flex flex-col justify-center items-center w-8 h-8 space-y-1.5 focus:outline-none">
+            <span class="line w-6 h-0.5 bg-white transition-all duration-300" id="line1"></span>
+            <span class="line w-6 h-0.5 bg-white transition-all duration-300" id="line2"></span>
+            <span class="line w-6 h-0.5 bg-white transition-all duration-300" id="line3"></span>
+        </button>
+    </div>
+
+    <div id="mobile-menu" class="md:hidden overflow-hidden max-h-0 transition-all duration-500 ease-in-out bg-black/90">
+        <div class="flex flex-col items-center pb-10 space-y-6 pt-4 border-t border-white/5">
+            <a href="index.html" class="menu-link text-xl">Home</a>
+            <a href="shop.html" class="menu-link text-xl">Shop</a>
+            <a href="blog.html" class="menu-link text-xl">Blog</a>
+            
+            <div class="flex flex-col gap-4 pt-4 border-t border-white/5 w-full items-center">
+                <a href="#"><img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Download_on_the_App_Store_Badge.svg" class="w-40"></a>
+                <a href="#"><img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" class="w-40"></a>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<div class="h-20"></div>
+
+<main class="max-w-7xl mx-auto px-6 pt-24">
+    <h1 class="text-5xl font-extrabold mb-10 text-center">YOUR ITEM <span class="text-gray-500">FOR SALE</span></h1>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="bg-gray-900 border border-gray-800 p-6 rounded-2xl text-center">
+            <div class="aspect-square bg-gray-800 rounded-xl mb-4"></div>
+            <h3 class="text-xl font-bold">GOOD IDEA TO SELL STH HERE</h3>
+            <p class="text-gray-400 mt-2">YOU CAN LINK THIS TO SHOPIFY LATER</p>
+            <button class="mt-4 bg-white text-black px-6 py-2 rounded-full font-semibold">Buy Now</button>
+        </div>
+    </div>
+</main>
+
+    <script src="script.js"></script>
+</body>
+</html>

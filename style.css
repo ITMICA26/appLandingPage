@@ -1,0 +1,73 @@
+/* Base Styles */
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #050505;
+    scroll-behavior: smooth;
+    margin: 0;
+    padding: 0;
+}
+
+/* Ensure the navbar doesn't clip the menu */
+.glass {
+    background: rgba(10, 10, 10, 0.8);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+.menu-open-active {
+    max-height: 450px !important; /* Adjust based on menu height */
+}
+
+/* Hamburger Animation (Important: ensure the button stays on top) */
+#menu-btn {
+    position: relative;
+    z-index: 110; /* Higher than the mobile menu */
+}
+
+/* Hamburger Animation Styles */
+.open #line1 { transform: translateY(7px) rotate(45deg); }
+.open #line2 { opacity: 0; }
+.open #line3 { transform: translateY(-7px) rotate(-45deg); }
+
+/* Ensure the menu fills the entire mobile screen correctly */
+#mobile-menu {
+    height: 100vh;
+    width: 100vw;
+    /* Use overscroll-behavior to prevent the background from moving */
+    overscroll-behavior: contain;
+}
+
+.menu-link {
+    color: #9ca3af;
+    transition: color 0.3s;
+}
+.menu-link:hover {
+    color: white;
+}
+.menu-link:active {
+    opacity: 0.5;
+}
+
+/* Fix for the "hidden" top links: 
+   We use justify-start and pt-32 (padding-top) 
+   so the links start safely below the thumb-zone/header. */
+
+.menu-link:hover {
+    opacity: 1;
+    letter-spacing: 1px;
+}
+/* Feature Box Logic */
+.feature-box.active {
+    background-color: rgba(31, 41, 55, 0.5); /* gray-800/50 */
+    border-color: #374151; /* gray-700 */
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+#feature-display {
+    animation: fadeIn 0.4s ease-out;
+}
